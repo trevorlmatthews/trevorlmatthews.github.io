@@ -115,7 +115,7 @@ analytics:
 # Site Author
 author:
   name             : "Trevor Matthews"
-  avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
+  avatar           : "/assets/images/IMG_3215.jpg"
   bio              : "UC San Diego Master's Student studying safe control of autonomous systems."
   location         : "La Jolla, CA"
   email            :
